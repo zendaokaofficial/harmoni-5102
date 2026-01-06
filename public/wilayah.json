@@ -1,0 +1,5770 @@
+[
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[002] ANTAP",
+        "kdsls": "[0001] BANJAR ANTAP DAJAN TELABAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[002] ANTAP",
+        "kdsls": "[0002] BANJAR ANTAP DAJAN SEMA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[002] ANTAP",
+        "kdsls": "[0003] BANJAR ANTAP DELOD SEMA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[002] ANTAP",
+        "kdsls": "[0004] BANJAR ANTAP KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[002] ANTAP",
+        "kdsls": "[0005] BANJAR SOKA KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[002] ANTAP",
+        "kdsls": "[0006] BANJAR SOKA KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[002] ANTAP",
+        "kdsls": "[0007] BANJAR PAYAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[002] ANTAP",
+        "kdsls": "[0008] BANJAR BATULUMBANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[002] ANTAP",
+        "kdsls": "[0009] BANJAR BONIAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[004] BAJERA",
+        "kdsls": "[0001] BANJAR BAJERA KAJA (010B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[004] BAJERA",
+        "kdsls": "[0002] BANJAR BAJERA TENGAH (008B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[004] BAJERA",
+        "kdsls": "[0003] BANJAR BAJERA KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[004] BAJERA",
+        "kdsls": "[0004] BANJAR BAJERA JERO"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[004] BAJERA",
+        "kdsls": "[0005] BANJAR SARASWATI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[004] BAJERA",
+        "kdsls": "[0006] BANJAR BAJERA SARI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[005] BEREMBENG",
+        "kdsls": "[0001] BANJAR BEREMBENG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[005] BEREMBENG",
+        "kdsls": "[0002] BANJAR GABLOGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[005] BEREMBENG",
+        "kdsls": "[0003] BANJAR CEKIK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[005] BEREMBENG",
+        "kdsls": "[0004] BANJAR BEBALI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[005] BEREMBENG",
+        "kdsls": "[0005] BANJAR BEBALI KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[006] SERAMPINGAN",
+        "kdsls": "[0001] BANJAR MUNGGU JEROAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[006] SERAMPINGAN",
+        "kdsls": "[0002] BANJAR BALE AGUNG-KABA KABA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[006] SERAMPINGAN",
+        "kdsls": "[0003] BANJAR DELOD SEMA CEMAGI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[006] SERAMPINGAN",
+        "kdsls": "[0004] BANJAR JEMBERANA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[006] SERAMPINGAN",
+        "kdsls": "[0005] BANJAR WANI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[006] SERAMPINGAN",
+        "kdsls": "[0006] BANJAR WARU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[014] SELEMADEG",
+        "kdsls": "[0001] BANJAR GAMONGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[014] SELEMADEG",
+        "kdsls": "[0002] BANJAR SINGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[014] SELEMADEG",
+        "kdsls": "[0003] BANJAR SELEMADEG KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[014] SELEMADEG",
+        "kdsls": "[0004] BANJAR SELEMADEG BALE AGUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[014] SELEMADEG",
+        "kdsls": "[0005] BANJAR SELEMADEG KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[014] SELEMADEG",
+        "kdsls": "[0006] BANJAR SUKAWATI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[014] SELEMADEG",
+        "kdsls": "[0007] BANJAR BABAKAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[015] PUPUAN SAWAH",
+        "kdsls": "[0001] BANJAR CANGKUP"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[015] PUPUAN SAWAH",
+        "kdsls": "[0002] BANJAR LALENG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[015] PUPUAN SAWAH",
+        "kdsls": "[0003] BANJAR PUPUAN SAWAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[015] PUPUAN SAWAH",
+        "kdsls": "[0004] BANJAR KIKIAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[018] WANAGIRI",
+        "kdsls": "[0001] BANJAR SAWAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[018] WANAGIRI",
+        "kdsls": "[0002] BANJAR BABAKAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[018] WANAGIRI",
+        "kdsls": "[0003] BANJAR PAJAHAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[018] WANAGIRI",
+        "kdsls": "[0004] BANJAR WANAGIRI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[018] WANAGIRI",
+        "kdsls": "[0005] BANJAR SARINBUANA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[018] WANAGIRI",
+        "kdsls": "[0006] BANJAR BIYAHAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[024] WANAGIRI KAUH",
+        "kdsls": "[0001] BANJAR KEBON ANYAR"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[024] WANAGIRI KAUH",
+        "kdsls": "[0002] BANJAR KEBON CEPAKA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[024] WANAGIRI KAUH",
+        "kdsls": "[0003] BANJAR KEBON TUMPALAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[024] WANAGIRI KAUH",
+        "kdsls": "[0004] BANJAR MENDEK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[024] WANAGIRI KAUH",
+        "kdsls": "[0005] BANJAR KERTA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[024] WANAGIRI KAUH",
+        "kdsls": "[0006] BANJAR KEBON BANTIRAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[025] MANIKYANG",
+        "kdsls": "[0001] BANJAR MANIKYANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[025] MANIKYANG",
+        "kdsls": "[0002] BANJAR CEPAKA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[025] MANIKYANG",
+        "kdsls": "[0003] BANJAR APIT YEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[025] MANIKYANG",
+        "kdsls": "[0004] BANJAR GUNIANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[026] BAJERA UTARA",
+        "kdsls": "[0001] BANJAR CIBUKAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[026] BAJERA UTARA",
+        "kdsls": "[0002] BANJAR TAMAN YOGA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[026] BAJERA UTARA",
+        "kdsls": "[0003] BANJAR MENUNGUL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[026] BAJERA UTARA",
+        "kdsls": "[0004] BANJAR MUNDUK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[026] BAJERA UTARA",
+        "kdsls": "[0005] BANJAR LENGANAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[010] SELEMADEG",
+        "kddesa": "[026] BAJERA UTARA",
+        "kdsls": "[0006] BANJAR KEBON"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[001] TEGAL MENGKEB",
+        "kdsls": "[0001] BANJAR KELECUNG KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[001] TEGAL MENGKEB",
+        "kdsls": "[0002] BANJAR KELECUNG KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[001] TEGAL MENGKEB",
+        "kdsls": "[0003] BANJAR ALAS"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[001] TEGAL MENGKEB",
+        "kdsls": "[0004] BANJAR MUNDUK ULAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[001] TEGAL MENGKEB",
+        "kdsls": "[0005] BANJAR BERANJINGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[001] TEGAL MENGKEB",
+        "kdsls": "[0006] BANJAR BONGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[001] TEGAL MENGKEB",
+        "kdsls": "[0007] BANJAR TEGALMENGKEB KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[001] TEGAL MENGKEB",
+        "kdsls": "[0008] BANJAR TEGALMENGKEB TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[001] TEGAL MENGKEB",
+        "kdsls": "[0009] BANJAR TEGALMENGKEB KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[002] BERABAN",
+        "kdsls": "[0001] BANJAR TEGES"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[002] BERABAN",
+        "kdsls": "[0002] BANJAR GEROMBONG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[002] BERABAN",
+        "kdsls": "[0003] BANJAR BERABAN KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[002] BERABAN",
+        "kdsls": "[0004] BANJAR BERABAN KAUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[002] BERABAN",
+        "kdsls": "[0005] BANJAR PONDOK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[003] TANGGUNTITI",
+        "kdsls": "[0001] BANJAR BATAN BUAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[003] TANGGUNTITI",
+        "kdsls": "[0002] BANJAR TEMUKU AYA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[003] TANGGUNTITI",
+        "kdsls": "[0003] BANJAR PONDOK MEKAR"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[003] TANGGUNTITI",
+        "kdsls": "[0004] BANJAR KEBON"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[003] TANGGUNTITI",
+        "kdsls": "[0005] BANJAR NYAMPUAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[003] TANGGUNTITI",
+        "kdsls": "[0006] BANJAR TANGGUNTITI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[003] TANGGUNTITI",
+        "kdsls": "[0007] BANJAR JAKA TEBEL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[004] MAMBANG",
+        "kdsls": "[0001] BANJAR DUKUH PULU KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[004] MAMBANG",
+        "kdsls": "[0002] BANJAR DUKUH PULU TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[004] MAMBANG",
+        "kdsls": "[0003] BANJAR DUKUH PULU KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[004] MAMBANG",
+        "kdsls": "[0004] BANJAR BABAKAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[004] MAMBANG",
+        "kdsls": "[0005] BANJAR ALAS"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[004] MAMBANG",
+        "kdsls": "[0006] BANJAR MAMBANG GEDE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[004] MAMBANG",
+        "kdsls": "[0007] BANJAR MAMBANG TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[004] MAMBANG",
+        "kdsls": "[0008] BANJAR MAMBANG KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[004] MAMBANG",
+        "kdsls": "[0009] BANJAR MAMBANG CELUK KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[004] MAMBANG",
+        "kdsls": "[0010] BANJAR MAMBANG CELUK KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[004] MAMBANG",
+        "kdsls": "[0011] BANJAR SAMBAT SEE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[005] BANTAS",
+        "kdsls": "[0001] BANJAR BUNUT PUHUN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[005] BANTAS",
+        "kdsls": "[0002] BANJAR GELOGOR"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[005] BANTAS",
+        "kdsls": "[0003] BANJAR BANTAS TENGAH KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[005] BANTAS",
+        "kdsls": "[0004] BANJAR BANTAS TENGAH KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[005] BANTAS",
+        "kdsls": "[0005] BANJAR BALE AGUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[005] BANTAS",
+        "kdsls": "[0006] BANJAR PUCUK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[006] MEGATI",
+        "kdsls": "[0001] BANJAR SERAMPINGAN KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[006] MEGATI",
+        "kdsls": "[0002] BANJAR SERAMPINGAN KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[006] MEGATI",
+        "kdsls": "[0003] BANJAR MEGATI KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[006] MEGATI",
+        "kdsls": "[0004] BANJAR MEGATI KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[006] MEGATI",
+        "kdsls": "[0005] BANJAR JELIJIH TEGEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[006] MEGATI",
+        "kdsls": "[0006] BANJAR JELIJIH LEBAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[006] MEGATI",
+        "kdsls": "[0007] BANJAR JELIJIH PONDOK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[006] MEGATI",
+        "kdsls": "[0008] BANJAR SESANDAN KAUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[006] MEGATI",
+        "kdsls": "[0009] BANJAR SESANDAN KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[007] GADUNGAN",
+        "kdsls": "[0001] BANJAR IPIL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[007] GADUNGAN",
+        "kdsls": "[0002] BANJAR WANI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[007] GADUNGAN",
+        "kdsls": "[0003] BANJAR GADUNGAN DESA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[007] GADUNGAN",
+        "kdsls": "[0004] BANJAR TEGEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[007] GADUNGAN",
+        "kdsls": "[0005] BANJAR SWASTIKA CARIK KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[007] GADUNGAN",
+        "kdsls": "[0006] BANJAR MEKAR SARI CARIK KAUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[007] GADUNGAN",
+        "kdsls": "[0007] BANJAR PONDOK KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[007] GADUNGAN",
+        "kdsls": "[0008] BANJAR PONDOK KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[007] GADUNGAN",
+        "kdsls": "[0009] BANJAR PANGKUNG LANGKUAS"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[007] GADUNGAN",
+        "kdsls": "[0010] BANJAR MUNDUK MALANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[008] GUNUNG SALAK",
+        "kdsls": "[0001] BANJAR GUNUNG SALAK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[008] GUNUNG SALAK",
+        "kdsls": "[0002] BANJAR BANGKIANG SIDEM"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[008] GUNUNG SALAK",
+        "kdsls": "[0003] BANJAR APIT YEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[008] GUNUNG SALAK",
+        "kdsls": "[0004] BANJAR KEMETUG DESA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[008] GUNUNG SALAK",
+        "kdsls": "[0005] BANJAR KEMETUG KANCIANA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[009] DALANG",
+        "kdsls": "[0001] BANJAR GEMPINIS KAUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[009] DALANG",
+        "kdsls": "[0002] BANJAR GEMPINIS KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[009] DALANG",
+        "kdsls": "[0003] BANJAR KETIMA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[009] DALANG",
+        "kdsls": "[0004] BANJAR DALANG ANYAR"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[009] DALANG",
+        "kdsls": "[0005] BANJAR DALANG DESA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[009] DALANG",
+        "kdsls": "[0006] BANJAR MUNDUK MALANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[010] GADUNG SARI",
+        "kdsls": "[0001] BANJAR CEPAKA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[010] GADUNG SARI",
+        "kdsls": "[0002] BANJAR NYATNYATAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[011] SELEMADEG TIMUR",
+        "kddesa": "[010] GADUNG SARI",
+        "kdsls": "[0003] BANJAR MUNDUK PAKEL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[001] LALANG LINGGAH",
+        "kdsls": "[0001] BANJAR LALANG LINGGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[001] LALANG LINGGAH",
+        "kdsls": "[0002] BANJAR PENGASAHAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[001] LALANG LINGGAH",
+        "kdsls": "[0003] BANJAR SURABERATA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[001] LALANG LINGGAH",
+        "kdsls": "[0004] BANJAR DESA ANYAR"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[001] LALANG LINGGAH",
+        "kdsls": "[0005] BANJAR BANJAR KUTUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[001] LALANG LINGGAH",
+        "kdsls": "[0006] BANJAR DAREN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[001] LALANG LINGGAH",
+        "kdsls": "[0007] BANJAR MEKAYU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[001] LALANG LINGGAH",
+        "kdsls": "[0008] BANJAR BEJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[001] LALANG LINGGAH",
+        "kdsls": "[0009] BANJAR YEH BAKUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[001] LALANG LINGGAH",
+        "kdsls": "[0010] BANJAR BANGKYANG JARAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[001] LALANG LINGGAH",
+        "kdsls": "[0011] BANJAR BUKIT TUMPENG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[002] ANTOSARI",
+        "kdsls": "[0001] BANJAR PETILES"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[002] ANTOSARI",
+        "kdsls": "[0002] BANJAR UMASEKA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[002] ANTOSARI",
+        "kdsls": "[0003] BANJAR GULINGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[002] ANTOSARI",
+        "kdsls": "[0004] BANJAR DANGIN PANGKUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[002] ANTOSARI",
+        "kdsls": "[0005] BANJAR TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[002] ANTOSARI",
+        "kdsls": "[0006] BANJAR DELOD RURUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[002] ANTOSARI",
+        "kdsls": "[0007] BANJAR BADE GEDE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[003] TIYING GADING",
+        "kdsls": "[0001] BANJAR AMPADAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[003] TIYING GADING",
+        "kdsls": "[0002] BANJAR TIYING GADING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[003] TIYING GADING",
+        "kdsls": "[0003] BANJAR DUKUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[003] TIYING GADING",
+        "kdsls": "[0004] BANJAR BANJAR ANYAR"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[003] TIYING GADING",
+        "kdsls": "[0005] BANJAR ANTAGANA KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[003] TIYING GADING",
+        "kdsls": "[0006] BANJAR ANTAGANA KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[004] LUMBUNG",
+        "kdsls": "[0001] BANJAR DAJAN SEMA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[004] LUMBUNG",
+        "kdsls": "[0002] BANJAR DELOD SEMA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[004] LUMBUNG",
+        "kdsls": "[0003] BANJAR ANOM"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[004] LUMBUNG",
+        "kdsls": "[0004] BANJAR SEMBUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[004] LUMBUNG",
+        "kdsls": "[0005] BANJAR CEPAKA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[004] LUMBUNG",
+        "kdsls": "[0006] BANJAR PENGREREGAN KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[004] LUMBUNG",
+        "kdsls": "[0007] BANJAR PENGREREGAN TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[004] LUMBUNG",
+        "kdsls": "[0008] BANJAR PENGREREGAN KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[005] LUMBUNG KAUH",
+        "kdsls": "[0001] BANJAR NAGASARI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[005] LUMBUNG KAUH",
+        "kdsls": "[0002] BANJAR DAUH SIYONG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[005] LUMBUNG KAUH",
+        "kdsls": "[0003] BANJAR TEGAL KONTANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[005] LUMBUNG KAUH",
+        "kdsls": "[0004] BANJAR YEH SILAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[005] LUMBUNG KAUH",
+        "kdsls": "[0005] BANJAR DELOD CEKING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[006] MUNDEH",
+        "kdsls": "[0001] BANJAR YEH KAYU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[006] MUNDEH",
+        "kdsls": "[0002] BANJAR PANCORAN KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[006] MUNDEH",
+        "kdsls": "[0003] BANJAR PANCORAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[006] MUNDEH",
+        "kdsls": "[0004] BANJAR NYUH GADING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[006] MUNDEH",
+        "kdsls": "[0005] BANJAR PENGEDAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[006] MUNDEH",
+        "kdsls": "[0006] BANJAR BANGAL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[006] MUNDEH",
+        "kdsls": "[0007] BANJAR AUMAN DELOD SEMA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[006] MUNDEH",
+        "kdsls": "[0008] BANJAR AUMAN DAJAN SEMA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[007] MUNDEH KANGIN",
+        "kdsls": "[0001] BANJAR MUNDEH KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[007] MUNDEH KANGIN",
+        "kdsls": "[0002] BANJAR MUNDEH KAWAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[007] MUNDEH KANGIN",
+        "kdsls": "[0003] BANJAR PAKUAJI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[007] MUNDEH KANGIN",
+        "kdsls": "[0004] BANJAR PASUT"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[007] MUNDEH KANGIN",
+        "kdsls": "[0005] BANJAR CANTEL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[007] MUNDEH KANGIN",
+        "kdsls": "[0006] BANJAR GELUNGGANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[008] ANGKAH",
+        "kdsls": "[0001] BANJAR MARGA TELU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[008] ANGKAH",
+        "kdsls": "[0002] BANJAR WANAYU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[008] ANGKAH",
+        "kdsls": "[0003] BANJAR SAMSAMAN KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[008] ANGKAH",
+        "kdsls": "[0004] BANJAR SAMSAMAN KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[008] ANGKAH",
+        "kdsls": "[0005] BANJAR ANGKAH PONDOK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[008] ANGKAH",
+        "kdsls": "[0006] BANJAR ANGKAH GEDE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[008] ANGKAH",
+        "kdsls": "[0007] BANJAR ANGKAH MUNDUK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[008] ANGKAH",
+        "kdsls": "[0008] BANJAR ANGKAH TEGEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[009] MUNDEH KAUH",
+        "kdsls": "[0001] BANJAR DAYANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[009] MUNDEH KAUH",
+        "kdsls": "[0002] BANJAR PENATARAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[009] MUNDEH KAUH",
+        "kdsls": "[0003] BANJAR DUKUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[009] MUNDEH KAUH",
+        "kdsls": "[0004] BANJAR PUCAK SARI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[009] MUNDEH KAUH",
+        "kdsls": "[0005] BANJAR KEDEWATAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[010] SELABIH",
+        "kdsls": "[0001] BANJAR SELABIH WANASARI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[010] SELABIH",
+        "kdsls": "[0002] BANJAR SELABIH TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[010] SELABIH",
+        "kdsls": "[0003] BANJAR SELABIH PANGKUNG KUNING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[011] BENGKEL SARI",
+        "kdsls": "[0001] BANJAR LABAK SUREN 1"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[011] BENGKEL SARI",
+        "kdsls": "[0002] BANJAR LABAK SUREN 2"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[011] BENGKEL SARI",
+        "kdsls": "[0003] BANJAR BENGKEL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[011] BENGKEL SARI",
+        "kdsls": "[0004] BANJAR SEMAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[012] SELEMADEG BARAT",
+        "kddesa": "[011] BENGKEL SARI",
+        "kdsls": "[0005] BANJAR TIREMAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[001] TIBUBIYU",
+        "kdsls": "[0001] BANJAR PASUT"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[001] TIBUBIYU",
+        "kdsls": "[0002] BANJAR TIBUBIU KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[001] TIBUBIYU",
+        "kdsls": "[0003] BANJAR TIBUBIU KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[001] TIBUBIYU",
+        "kdsls": "[0004] BANJAR TEGAL TEMU KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[001] TIBUBIYU",
+        "kdsls": "[0005] BANJAR TEGAL TEMU KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[002] KELATING",
+        "kdsls": "[0001] BANJAR DUKUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[002] KELATING",
+        "kdsls": "[0002] BANJAR DANGIN PANGKUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[002] KELATING",
+        "kdsls": "[0003] BANJAR SANGGING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[002] KELATING",
+        "kdsls": "[0004] BANJAR PANDE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[002] KELATING",
+        "kdsls": "[0005] BANJAR DANGIN JALAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[002] KELATING",
+        "kdsls": "[0006] BANJAR DAUH JALAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[003] PENARUKAN",
+        "kdsls": "[0001] BANJAR PENARUKAN BANTAS"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[003] PENARUKAN",
+        "kdsls": "[0002] BANJAR PENARUKAN KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[003] PENARUKAN",
+        "kdsls": "[0003] BANJAR PENARUKAN TENGAH KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[003] PENARUKAN",
+        "kdsls": "[0004] BANJAR PENARUKAN TENGAH KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[003] PENARUKAN",
+        "kdsls": "[0005] BANJAR PENARUKAN KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[004] BELUMBANG",
+        "kdsls": "[0001] BANJAR TIBUPOH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[004] BELUMBANG",
+        "kdsls": "[0002] BANJAR BELONG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[004] BELUMBANG",
+        "kdsls": "[0003] BANJAR YEH MALET KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[004] BELUMBANG",
+        "kdsls": "[0004] BANJAR YEH MALET KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[004] BELUMBANG",
+        "kdsls": "[0005] BANJAR BELUMBANG KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[004] BELUMBANG",
+        "kdsls": "[0006] BANJAR BELUMBANG TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[004] BELUMBANG",
+        "kdsls": "[0007] BANJAR BELUMBANG KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[004] BELUMBANG",
+        "kdsls": "[0008] BANJAR LANGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[005] TISTA",
+        "kdsls": "[0001] BANJAR DAUH PANGKUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[005] TISTA",
+        "kdsls": "[0002] BANJAR LEBAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[005] TISTA",
+        "kdsls": "[0003] BANJAR DANGIN PANGKUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[005] TISTA",
+        "kdsls": "[0004] BANJAR CARIK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[006] KERAMBITAN",
+        "kdsls": "[0001] BANJAR PEKANDELAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[006] KERAMBITAN",
+        "kdsls": "[0002] BANJAR KEDAMPAL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[006] KERAMBITAN",
+        "kdsls": "[0003] BANJAR TENGAH KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[006] KERAMBITAN",
+        "kdsls": "[0004] BANJAR TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[006] KERAMBITAN",
+        "kdsls": "[0005] BANJAR TENGAH KAWAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[006] KERAMBITAN",
+        "kdsls": "[0006] BANJAR WANI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[006] KERAMBITAN",
+        "kdsls": "[0007] BANJAR WANI KAWAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[007] PANGKUNG KARUNG",
+        "kdsls": "[0001] BANJAR SERONGGA KEMENUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[007] PANGKUNG KARUNG",
+        "kdsls": "[0002] BANJAR SERONGGA GEDE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[007] PANGKUNG KARUNG",
+        "kdsls": "[0003] BANJAR SERONGGA PONDOK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[007] PANGKUNG KARUNG",
+        "kdsls": "[0004] BANJAR PANGKUNGKARUNG KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[007] PANGKUNG KARUNG",
+        "kdsls": "[0005] BANJAR PANGKUNGKARUNG KAWAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[007] PANGKUNG KARUNG",
+        "kdsls": "[0006] BANJAR SELINGSING KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[007] PANGKUNG KARUNG",
+        "kdsls": "[0007] BANJAR SELINGSING KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[008] KUKUH",
+        "kdsls": "[0001] BANJAR KUKUH KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[008] KUKUH",
+        "kdsls": "[0002] BANJAR KUKUH KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[008] KUKUH",
+        "kdsls": "[0003] BANJAR SAMSAMAN KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[008] KUKUH",
+        "kdsls": "[0004] BANJAR SAMSAMAN ALAS"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[008] KUKUH",
+        "kdsls": "[0005] BANJAR KUKUH KAWAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[009] BATURITI",
+        "kdsls": "[0001] BANJAR MUNDUK CATU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[009] BATURITI",
+        "kdsls": "[0002] BANJAR DUKUH GEDE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[009] BATURITI",
+        "kdsls": "[0003] BANJAR DUKUH BELONG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[009] BATURITI",
+        "kdsls": "[0004] BANJAR BATURITI KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[009] BATURITI",
+        "kdsls": "[0005] BANJAR BATURITI TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[009] BATURITI",
+        "kdsls": "[0006] BANJAR BATURITI KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[010] MELILING",
+        "kdsls": "[0001] BANJAR JAGATAMU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[010] MELILING",
+        "kdsls": "[0002] BANJAR MELILING KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[010] MELILING",
+        "kdsls": "[0003] BANJAR MELILING KAWAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[010] MELILING",
+        "kdsls": "[0004] BANJAR BANGKIANG MAYUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[011] SEMBUNG GEDE",
+        "kdsls": "[0001] BANJAR MANDUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[011] SEMBUNG GEDE",
+        "kdsls": "[0002] BANJAR MANDUNG KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[011] SEMBUNG GEDE",
+        "kdsls": "[0003] BANJAR SEMBUNG GEDE KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[011] SEMBUNG GEDE",
+        "kdsls": "[0004] BANJAR SEMBUNG MERANGGI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[011] SEMBUNG GEDE",
+        "kdsls": "[0005] BANJAR SEMBUNG GEDE (011B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[011] SEMBUNG GEDE",
+        "kdsls": "[0006] BANJAR SEMBUNG KUMPI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[011] SEMBUNG GEDE",
+        "kdsls": "[0007] BANJAR BATUAJI KAWAN KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[011] SEMBUNG GEDE",
+        "kdsls": "[0008] BANJAR BATUAJI KAWAN KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[011] SEMBUNG GEDE",
+        "kdsls": "[0009] BANJAR PAYUK BANGKAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[011] SEMBUNG GEDE",
+        "kdsls": "[0010] BANJAR SARASIDI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[012] SAMSAM",
+        "kdsls": "[0001] BANJAR LUMAJANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[012] SAMSAM",
+        "kdsls": "[0002] BANJAR SAMSAM II"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[012] SAMSAM",
+        "kdsls": "[0003] BANJAR SAMSAM I"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[012] SAMSAM",
+        "kdsls": "[0004] BANJAR PENYALIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[012] SAMSAM",
+        "kdsls": "[0005] BANJAR KUTUH KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[012] SAMSAM",
+        "kdsls": "[0006] BANJAR KUTUH KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[013] BATUAJI",
+        "kdsls": "[0001] BANJAR PELEM GEDE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[013] BATUAJI",
+        "kdsls": "[0002] BANJAR BATUAJI KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[013] BATUAJI",
+        "kdsls": "[0003] BANJAR BATUAJI TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[013] BATUAJI",
+        "kdsls": "[0004] BANJAR BATUAJI KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[013] BATUAJI",
+        "kdsls": "[0005] BANJAR PENULISAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[013] BATUAJI",
+        "kdsls": "[0006] BANJAR JANGKAHAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[014] KESIUT",
+        "kdsls": "[0001] BANJAR KESIUT KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[014] KESIUT",
+        "kdsls": "[0002] BANJAR KESIUT TENGAH KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[014] KESIUT",
+        "kdsls": "[0003] BANJAR KESIUT TENGAH KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[014] KESIUT",
+        "kdsls": "[0004] BANJAR KESIUT KAWAN KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[014] KESIUT",
+        "kdsls": "[0005] BANJAR KESIUT KAWAN KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[015] TIMPAG",
+        "kdsls": "[0001] BANJAR DELOD PEKEN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[015] TIMPAG",
+        "kdsls": "[0002] BANJAR DAJAN PEKEN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[015] TIMPAG",
+        "kdsls": "[0003] BANJAR BELULUK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[015] TIMPAG",
+        "kdsls": "[0004] BANJAR SAMBIAN PONDOK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[015] TIMPAG",
+        "kdsls": "[0005] BANJAR SAMBIAN TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[020] KERAMBITAN",
+        "kddesa": "[015] TIMPAG",
+        "kdsls": "[0006] BANJAR TELAGA TUNJUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[001] SUDIMARA",
+        "kdsls": "[0001] BANJAR YEH GANGGA (001P)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[001] SUDIMARA",
+        "kdsls": "[0002] BANJAR SUDIMARA KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[001] SUDIMARA",
+        "kdsls": "[0003] BANJAR SUDIMARA KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[001] SUDIMARA",
+        "kdsls": "[0004] BANJAR CENGOLO"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[001] SUDIMARA",
+        "kdsls": "[0005] BANJAR KALANGANYAR KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[001] SUDIMARA",
+        "kdsls": "[0006] BANJAR KALANGANYAR"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[001] SUDIMARA",
+        "kdsls": "[0007] BANJAR JELAE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[001] SUDIMARA",
+        "kdsls": "[0008] BANJAR SAKEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[001] SUDIMARA",
+        "kdsls": "[0009] BANJAR CELUK KANGINAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[001] SUDIMARA",
+        "kdsls": "[0010] BANJAR KATIMEMES"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[002] BONGAN",
+        "kdsls": "[0001] BANJAR BONGAN PALA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[002] BONGAN",
+        "kdsls": "[0002] BANJAR BONGAN GEDE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[002] BONGAN",
+        "kdsls": "[0003] BANJAR BONGAN TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[002] BONGAN",
+        "kdsls": "[0004] BANJAR BONGAN LEBAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[002] BONGAN",
+        "kdsls": "[0005] BANJAR BONGAN JAWA KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[002] BONGAN",
+        "kdsls": "[0006] BANJAR BONGAN JAWA KAWAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[002] BONGAN",
+        "kdsls": "[0007] BANJAR BONGAN KAUH KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[002] BONGAN",
+        "kdsls": "[0008] BANJAR BONGAN KAUH KELOD (006B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[002] BONGAN",
+        "kdsls": "[0009] BANJAR WANASARA KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[002] BONGAN",
+        "kdsls": "[0010] BANJAR WANASARA KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[002] BONGAN",
+        "kdsls": "[0011] BANJAR BEDHA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[003] GUBUG",
+        "kdsls": "[0001] BANJAR TAMAN (013B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[003] GUBUG",
+        "kdsls": "[0002] BANJAR TONJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[003] GUBUG",
+        "kdsls": "[0003] BANJAR PANDE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[003] GUBUG",
+        "kdsls": "[0004] BANJAR BATU SANGIAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[003] GUBUG",
+        "kdsls": "[0005] BANJAR GUBUG BALERAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[003] GUBUG",
+        "kdsls": "[0006] BANJAR GUBUG BELODAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[003] GUBUG",
+        "kdsls": "[0007] BANJAR PENGAYEHAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[003] GUBUG",
+        "kdsls": "[0008] BANJAR CURAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[004] DAUH PEKEN",
+        "kdsls": "[0001] BANJAR JAMBE BELODAN (048B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[004] DAUH PEKEN",
+        "kdsls": "[0002] BANJAR TEGAL BALERAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[004] DAUH PEKEN",
+        "kdsls": "[0003] BANJAR DAUH PALA (030B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[004] DAUH PEKEN",
+        "kdsls": "[0004] BANJAR DUKUH (001B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[004] DAUH PEKEN",
+        "kdsls": "[0005] BANJAR TEGAL BELODAN (004B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[004] DAUH PEKEN",
+        "kdsls": "[0006] BANJAR TUNGGAL SARI (017B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[005] DELOD PEKEN",
+        "kdsls": "[0001] BANJAR DELOD RURUNG (012B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[005] DELOD PEKEN",
+        "kdsls": "[0002] BANJAR GEROKGAK GEDE (001B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[005] DELOD PEKEN",
+        "kdsls": "[0003] BANJAR GEROKGAK TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[005] DELOD PEKEN",
+        "kdsls": "[0004] BANJAR SAKENAN BELODAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[005] DELOD PEKEN",
+        "kdsls": "[0005] BANJAR SAKENAN BALERAN (016B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[005] DELOD PEKEN",
+        "kdsls": "[0006] BANJAR TAMAN SARI (025B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[005] DELOD PEKEN",
+        "kdsls": "[0007] BANJAR PANGKUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[006] DAJAN PEKEN",
+        "kdsls": "[0001] BANJAR KAMASAN (020B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[006] DAJAN PEKEN",
+        "kdsls": "[0002] BANJAR MALKANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[006] DAJAN PEKEN",
+        "kdsls": "[0003] BANJAR PASEKAN BLODAN (012B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[006] DAJAN PEKEN",
+        "kdsls": "[0004] BANJAR LEBAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[006] DAJAN PEKEN",
+        "kdsls": "[0005] BANJAR JAMBE BALERAN (001B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[006] DAJAN PEKEN",
+        "kdsls": "[0006] BANJAR PASEKAN BALERAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[006] DAJAN PEKEN",
+        "kdsls": "[0007] BANJAR PANDE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[006] DAJAN PEKEN",
+        "kdsls": "[0008] BANJAR DANGIN CARIK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[007] SUBAMIA",
+        "kdsls": "[0001] BANJAR SUBAMIA AMBAL AMBAL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[007] SUBAMIA",
+        "kdsls": "[0002] BANJAR SUBAMIA DENCARIK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[007] SUBAMIA",
+        "kdsls": "[0003] BANJAR SUBAMIA BALE AGUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[007] SUBAMIA",
+        "kdsls": "[0004] BANJAR SUBAMIA KELONG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[008] DENBANTAS",
+        "kdsls": "[0001] BANJAR DENBANTAS (005B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[008] DENBANTAS",
+        "kdsls": "[0002] BANJAR BAKISAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[008] DENBANTAS",
+        "kdsls": "[0003] BANJAR DUKUH BUAHAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[008] DENBANTAS",
+        "kdsls": "[0004] BANJAR CELAGI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[008] DENBANTAS",
+        "kdsls": "[0005] BANJAR TUAKILANG BALERAN (013P)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[008] DENBANTAS",
+        "kdsls": "[0006] BANJAR TUAKILANG DELODAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[009] BUAHAN",
+        "kdsls": "[0001] BANJAR BUAHAN TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[009] BUAHAN",
+        "kdsls": "[0002] BANJAR BUAHAN UTARA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[009] BUAHAN",
+        "kdsls": "[0003] BANJAR BUAHAN SELATAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[010] TUNJUK",
+        "kdsls": "[0001] BANJAR BUNGAN KAPAL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[010] TUNJUK",
+        "kdsls": "[0002] BANJAR LEGUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[010] TUNJUK",
+        "kdsls": "[0003] BANJAR TUNJUK KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[010] TUNJUK",
+        "kdsls": "[0004] BANJAR TUNJUK TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[010] TUNJUK",
+        "kdsls": "[0005] BANJAR TUNJUK KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[010] TUNJUK",
+        "kdsls": "[0006] BANJAR BENG KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[010] TUNJUK",
+        "kdsls": "[0007] BANJAR BENG KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[011] WANASARI",
+        "kdsls": "[0001] BANJAR ABIAN LALANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[011] WANASARI",
+        "kdsls": "[0002] BANJAR PERIYUKTI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[011] WANASARI",
+        "kdsls": "[0003] BANJAR WANASARI BELODAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[011] WANASARI",
+        "kdsls": "[0004] BANJAR WANASARI TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[011] WANASARI",
+        "kdsls": "[0005] BANJAR WANASARI BALERAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[012] SESANDAN",
+        "kdsls": "[0001] BANJAR SANDAN PONDOK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[012] SESANDAN",
+        "kdsls": "[0002] BANJAR SANDAN TEGEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[012] SESANDAN",
+        "kdsls": "[0003] BANJAR SANDAN DANGIN YEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[012] SESANDAN",
+        "kdsls": "[0004] BANJAR SANDAN DAUH YEH BALERAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[012] SESANDAN",
+        "kdsls": "[0005] BANJAR SANDAN DAUH YEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[012] SESANDAN",
+        "kdsls": "[0006] BANJAR SANDAN LEBAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[030] TABANAN",
+        "kddesa": "[012] SESANDAN",
+        "kdsls": "[0007] BANJAR SEKARTAJI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[001] PANGKUNG TIBAH",
+        "kdsls": "[0001] BANJAR PANGKUNG TIBAH BALERAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[001] PANGKUNG TIBAH",
+        "kdsls": "[0002] BANJAR PANGKUNG TIBAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[001] PANGKUNG TIBAH",
+        "kdsls": "[0003] BANJAR LANGUDU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[002] BELALANG",
+        "kdsls": "[0001] BANJAR KEDUNGU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[002] BELALANG",
+        "kdsls": "[0002] BANJAR DAUH RURUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[002] BELALANG",
+        "kdsls": "[0003] BANJAR DANGIN JELINJING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[002] BELALANG",
+        "kdsls": "[0004] BANJAR PACUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[002] BELALANG",
+        "kdsls": "[0005] BANJAR KEBILBIL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[003] BERABAN",
+        "kdsls": "[0001] BANJAR BATU GAING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[003] BERABAN",
+        "kdsls": "[0002] BANJAR DUKUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[003] BERABAN",
+        "kdsls": "[0003] BANJAR NYANYI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[003] BERABAN",
+        "kdsls": "[0004] BANJAR BATUGAING KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[003] BERABAN",
+        "kdsls": "[0005] BANJAR BERABAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[003] BERABAN",
+        "kdsls": "[0006] BANJAR SINJUANA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[003] BERABAN",
+        "kdsls": "[0007] BANJAR BATAN BUAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[003] BERABAN",
+        "kdsls": "[0008] BANJAR BATAN BUAH KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[003] BERABAN",
+        "kdsls": "[0009] BANJAR GEGELANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[003] BERABAN",
+        "kdsls": "[0010] BANJAR ULUN DESA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[004] BUWIT",
+        "kdsls": "[0001] BANJAR BUWIT"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[004] BUWIT",
+        "kdsls": "[0002] BANJAR DELOD SEMA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[004] BUWIT",
+        "kdsls": "[0003] BANJAR KELAKAHAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[004] BUWIT",
+        "kdsls": "[0004] BANJAR DELOD UMA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[005] CEPAKA",
+        "kdsls": "[0001] BANJAR BATAN DUREN (001B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[005] CEPAKA",
+        "kdsls": "[0002] BANJAR LALANG PASEK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[005] CEPAKA",
+        "kdsls": "[0003] BANJAR CEPAKA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[006] KABA-KABA",
+        "kdsls": "[0001] BANJAR TEGAL KEPUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[006] KABA-KABA",
+        "kdsls": "[0002] BANJAR DAUH YEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[006] KABA-KABA",
+        "kdsls": "[0003] BANJAR DANGIN UMA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[006] KABA-KABA",
+        "kdsls": "[0004] BANJAR BUADING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[006] KABA-KABA",
+        "kdsls": "[0005] BANJAR DUALANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[006] KABA-KABA",
+        "kdsls": "[0006] BANJAR GADUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[006] KABA-KABA",
+        "kdsls": "[0007] BANJAR SENGGUAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[006] KABA-KABA",
+        "kdsls": "[0008] BANJAR JUNTAL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[006] KABA-KABA",
+        "kdsls": "[0009] BANJAR BERINGKIT"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[006] KABA-KABA",
+        "kdsls": "[0010] BANJAR PILISAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[007] PANDAK GEDE",
+        "kdsls": "[0001] BANJAR BATAN POH (013B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[007] PANDAK GEDE",
+        "kdsls": "[0002] BANJAR PANGKUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[007] PANDAK GEDE",
+        "kdsls": "[0003] BANJAR SABA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[007] PANDAK GEDE",
+        "kdsls": "[0004] BANJAR BELATUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[007] PANDAK GEDE",
+        "kdsls": "[0005] BANJAR PANTI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[007] PANDAK GEDE",
+        "kdsls": "[0006] BANJAR TAMAN SARI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[007] PANDAK GEDE",
+        "kdsls": "[0007] BANJAR KEBON"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[007] PANDAK GEDE",
+        "kdsls": "[0008] BANJAR PASTI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[008] BENGKEL",
+        "kdsls": "[0001] BANJAR BUDUK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[008] BENGKEL",
+        "kdsls": "[0002] BANJAR BENGKEL GEDE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[008] BENGKEL",
+        "kdsls": "[0003] BANJAR BENGKEL KAWAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[008] BENGKEL",
+        "kdsls": "[0004] BANJAR TELENGIS"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[009] PEJATEN",
+        "kdsls": "[0001] BANJAR PANGKUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[009] PEJATEN",
+        "kdsls": "[0002] BANJAR SIMPANGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[009] PEJATEN",
+        "kdsls": "[0003] BANJAR BADUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[009] PEJATEN",
+        "kdsls": "[0004] BANJAR PAMESAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[009] PEJATEN",
+        "kdsls": "[0005] BANJAR DUKUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[009] PEJATEN",
+        "kdsls": "[0006] BANJAR PEJATEN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[009] PEJATEN",
+        "kdsls": "[0007] BANJAR BALERAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[009] PEJATEN",
+        "kdsls": "[0008] BANJAR DALEM"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[010] NYITDAH",
+        "kdsls": "[0001] BANJAR KEBON"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[010] NYITDAH",
+        "kdsls": "[0002] BANJAR SENGGUAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[010] NYITDAH",
+        "kdsls": "[0003] BANJAR TEGAL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[010] NYITDAH",
+        "kdsls": "[0004] BANJAR TEGAL ANTUGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[010] NYITDAH",
+        "kdsls": "[0005] BANJAR SUDA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[010] NYITDAH",
+        "kdsls": "[0006] BANJAR SUDA KANGINAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[010] NYITDAH",
+        "kdsls": "[0007] BANJAR BABAKAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[010] NYITDAH",
+        "kdsls": "[0008] BANJAR MENGENING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[011] PANDAK BANDUNG",
+        "kdsls": "[0001] BANJAR BANDUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[011] PANDAK BANDUNG",
+        "kdsls": "[0002] BANJAR LAING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[011] PANDAK BANDUNG",
+        "kdsls": "[0003] BANJAR MERANGGI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[011] PANDAK BANDUNG",
+        "kdsls": "[0004] BANJAR MALMUNDEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[012] NYAMBU",
+        "kdsls": "[0001] BANJAR DUKUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[012] NYAMBU",
+        "kdsls": "[0002] BANJAR KEBAYAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[012] NYAMBU",
+        "kdsls": "[0003] BANJAR MUNDEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[012] NYAMBU",
+        "kdsls": "[0004] BANJAR TOHJIWA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[012] NYAMBU",
+        "kdsls": "[0005] BANJAR NYAMBU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[012] NYAMBU",
+        "kdsls": "[0006] BANJAR CARIK PADANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[013] KEDIRI",
+        "kdsls": "[0001] BANJAR JAGASATRU (021B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[013] KEDIRI",
+        "kdsls": "[0002] BANJAR SEMA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[013] KEDIRI",
+        "kdsls": "[0003] BANJAR PUSEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[013] KEDIRI",
+        "kdsls": "[0004] BANJAR PANDE (006B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[013] KEDIRI",
+        "kdsls": "[0005] BANJAR DELOD PURI (003B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[013] KEDIRI",
+        "kdsls": "[0006] BANJAR PANTI (002B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[013] KEDIRI",
+        "kdsls": "[0007] BANJAR DEMUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[014] ABIAN TUWUNG",
+        "kdsls": "[0001] BANJAR TAMAN SURODADI (001B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[014] ABIAN TUWUNG",
+        "kdsls": "[0002] BANJAR KORIPAN KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[014] ABIAN TUWUNG",
+        "kdsls": "[0003] BANJAR ABIAN TUWUNG KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[014] ABIAN TUWUNG",
+        "kdsls": "[0004] BANJAR DAKDAKAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[014] ABIAN TUWUNG",
+        "kdsls": "[0005] BANJAR ABIANTUWUNG KAJA (013B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[014] ABIAN TUWUNG",
+        "kdsls": "[0006] BANJAR PASEKAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[014] ABIAN TUWUNG",
+        "kdsls": "[0007] BANJAR BALU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[014] ABIAN TUWUNG",
+        "kdsls": "[0008] BANJAR KORIPAN KAJA (016B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[014] ABIAN TUWUNG",
+        "kdsls": "[0009] BANJAR YANGAPI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[014] ABIAN TUWUNG",
+        "kdsls": "[0010] BANJAR TAPESAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[014] ABIAN TUWUNG",
+        "kdsls": "[0011] BANJAR SURALAGA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[014] ABIAN TUWUNG",
+        "kdsls": "[0012] BANJAR PANGKUNG NYULING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[014] ABIAN TUWUNG",
+        "kdsls": "[0013] BANJAR GANTER"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[015] BANJAR ANYAR",
+        "kdsls": "[0001] BANJAR SANGGULAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[015] BANJAR ANYAR",
+        "kdsls": "[0002] BANJAR TAMAN SARI ANYAR"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[015] BANJAR ANYAR",
+        "kdsls": "[0003] BANJAR TAMAN SEKAR"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[015] BANJAR ANYAR",
+        "kdsls": "[0004] BANJAR BANJAR ANYAR (010B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[015] BANJAR ANYAR",
+        "kdsls": "[0005] BANJAR DAJAN TENTEN (019B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[015] BANJAR ANYAR",
+        "kdsls": "[0006] BANJAR SANGGULAN ANYAR (017B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[015] BANJAR ANYAR",
+        "kdsls": "[0007] BANJAR JADI ANYAR (031B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[015] BANJAR ANYAR",
+        "kdsls": "[0008] BANJAR TANAH BANG (026B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[015] BANJAR ANYAR",
+        "kdsls": "[0009] BANJAR SENAPAHAN KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[015] BANJAR ANYAR",
+        "kdsls": "[0010] BANJAR SENAPAHAN KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[015] BANJAR ANYAR",
+        "kdsls": "[0011] BANJAR PEMENANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[015] BANJAR ANYAR",
+        "kdsls": "[0012] BANJAR JADI DESA (030B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[040] KEDIRI",
+        "kddesa": "[015] BANJAR ANYAR",
+        "kdsls": "[0013] BANJAR JADI BABAKAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[001] TEGALJADI",
+        "kdsls": "[0001] BANJAR ADENG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[001] TEGALJADI",
+        "kdsls": "[0002] BANJAR PENGEMBUNGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[001] TEGALJADI",
+        "kdsls": "[0003] BANJAR TEGAL JADI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[002] KUKUH",
+        "kdsls": "[0001] BANJAR TEGAL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[002] KUKUH",
+        "kdsls": "[0002] BANJAR DENUMA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[002] KUKUH",
+        "kdsls": "[0003] BANJAR BATANWANI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[002] KUKUH",
+        "kdsls": "[0004] BANJAR DALEM KERTI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[002] KUKUH",
+        "kdsls": "[0005] BANJAR TATAG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[002] KUKUH",
+        "kdsls": "[0006] BANJAR MUNGGAL (008P)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[002] KUKUH",
+        "kdsls": "[0007] BANJAR TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[002] KUKUH",
+        "kdsls": "[0008] BANJAR LODALANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[003] BERINGKIT BELAYU",
+        "kdsls": "[0001] BANJAR BERINGKIT"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[003] BERINGKIT BELAYU",
+        "kdsls": "[0002] BANJAR JEBAUD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[003] BERINGKIT BELAYU",
+        "kdsls": "[0003] BANJAR BAJERA BELAYU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[003] BERINGKIT BELAYU",
+        "kdsls": "[0004] BANJAR BAJERA PAGEBEGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[004] PEKEN BELAYU",
+        "kdsls": "[0001] BANJAR PEKANDELAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[004] PEKEN BELAYU",
+        "kdsls": "[0002] BANJAR PEKEN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[004] PEKEN BELAYU",
+        "kdsls": "[0003] BANJAR TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[004] PEKEN BELAYU",
+        "kdsls": "[0004] BANJAR GUNUNG SIKU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[004] PEKEN BELAYU",
+        "kdsls": "[0005] BANJAR UMABIAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[005] BATANNYUH",
+        "kdsls": "[0001] BANJAR BATANNYUH KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[005] BATANNYUH",
+        "kdsls": "[0002] BANJAR BATANNYUH KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[005] BATANNYUH",
+        "kdsls": "[0003] BANJAR UMADIWANG KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[005] BATANNYUH",
+        "kdsls": "[0004] BANJAR UMADIWANG KAWAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[006] KUWUM",
+        "kdsls": "[0001] BANJAR KUWUM TEGAL LINGGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[006] KUWUM",
+        "kdsls": "[0002] BANJAR KUWUM MAMBAL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[006] KUWUM",
+        "kdsls": "[0003] BANJAR KUWUM ANYAR"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[006] KUWUM",
+        "kdsls": "[0004] BANJAR KUWUM ANCAK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[006] KUWUM",
+        "kdsls": "[0005] BANJAR KUWUM ANCAK BIJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[007] CAUBELAYU",
+        "kdsls": "[0001] BANJAR CAU BELAYU (001B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[007] CAUBELAYU",
+        "kdsls": "[0002] BANJAR SERIBUPATI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[007] CAUBELAYU",
+        "kdsls": "[0003] BANJAR BABAKAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[007] CAUBELAYU",
+        "kdsls": "[0004] BANJAR PADANGALING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[008] SELANBAWAK",
+        "kdsls": "[0001] BANJAR PEKILEN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[008] SELANBAWAK",
+        "kdsls": "[0002] BANJAR KEKERAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[008] SELANBAWAK",
+        "kdsls": "[0003] BANJAR MANIK GUNUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[008] SELANBAWAK",
+        "kdsls": "[0004] BANJAR SELANBAWAK KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[008] SELANBAWAK",
+        "kdsls": "[0005] BANJAR SELANBAWAK KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[009] MARGA",
+        "kdsls": "[0001] BANJAR LEBAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[009] MARGA",
+        "kdsls": "[0002] BANJAR BASA (002B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[009] MARGA",
+        "kdsls": "[0003] BANJAR BENG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[009] MARGA",
+        "kdsls": "[0004] BANJAR TEMBAU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[010] PETIGA",
+        "kdsls": "[0001] BANJAR SEMINGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[010] PETIGA",
+        "kdsls": "[0002] BANJAR PETIGA KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[010] PETIGA",
+        "kdsls": "[0003] BANJAR BELAMBAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[011] TUA",
+        "kdsls": "[0001] BANJAR TUA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[011] TUA",
+        "kdsls": "[0002] BANJAR CAU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[011] TUA",
+        "kdsls": "[0003] BANJAR BAYAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[012] PAYANGAN",
+        "kdsls": "[0001] BANJAR BUNUTIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[012] PAYANGAN",
+        "kdsls": "[0002] BANJAR KALIBALANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[012] PAYANGAN",
+        "kdsls": "[0003] BANJAR PAYANGAN GRESEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[012] PAYANGAN",
+        "kdsls": "[0004] BANJAR PAYANGAN KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[012] PAYANGAN",
+        "kdsls": "[0005] BANJAR PAYANGAN TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[012] PAYANGAN",
+        "kdsls": "[0006] BANJAR ALAS TERUNA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[012] PAYANGAN",
+        "kdsls": "[0007] BANJAR ALAS SANDAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[012] PAYANGAN",
+        "kdsls": "[0008] BANJAR PAYANGAN MEDI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[012] PAYANGAN",
+        "kdsls": "[0009] BANJAR GELAGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[013] DAUH PURI",
+        "kdsls": "[0001] BANJAR KELACI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[013] DAUH PURI",
+        "kdsls": "[0002] BANJAR OLE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[014] DAJAN PURI",
+        "kdsls": "[0001] BANJAR ANYAR"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[014] DAJAN PURI",
+        "kdsls": "[0002] BANJAR BUGBUGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[014] DAJAN PURI",
+        "kdsls": "[0003] BANJAR TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[014] DAJAN PURI",
+        "kdsls": "[0004] BANJAR TENGAH SEMETON"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[015] GELUNTUNG",
+        "kdsls": "[0001] BANJAR UMABALI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[015] GELUNTUNG",
+        "kdsls": "[0002] BANJAR GELUNTUNG KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[015] GELUNTUNG",
+        "kdsls": "[0003] BANJAR GELUNTUNG KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[015] GELUNTUNG",
+        "kdsls": "[0004] BANJAR KIKIK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[016] BARU",
+        "kdsls": "[0001] BANJAR BARU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[016] BARU",
+        "kdsls": "[0002] BANJAR RADEN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[016] BARU",
+        "kdsls": "[0003] BANJAR PINGE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[050] MARGA",
+        "kddesa": "[016] BARU",
+        "kdsls": "[0004] BANJAR SUSUT"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[001] PEREAN",
+        "kdsls": "[0001] BANJAR PENYUCUK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[001] PEREAN",
+        "kdsls": "[0002] BANJAR PEREAN (003B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[001] PEREAN",
+        "kdsls": "[0003] BANJAR PUSEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[001] PEREAN",
+        "kdsls": "[0004] BANJAR BUNYUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[002] PEREAN TENGAH",
+        "kdsls": "[0001] BANJAR SELAT"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[002] PEREAN TENGAH",
+        "kdsls": "[0002] BANJAR BERTEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[002] PEREAN TENGAH",
+        "kdsls": "[0003] BANJAR TUKA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[002] PEREAN TENGAH",
+        "kdsls": "[0004] BANJAR KUKUB"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[003] PEREAN KANGIN",
+        "kdsls": "[0001] BANJAR BASANGBE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[003] PEREAN KANGIN",
+        "kdsls": "[0002] BANJAR PIUN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[003] PEREAN KANGIN",
+        "kdsls": "[0003] BANJAR LEBA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[003] PEREAN KANGIN",
+        "kdsls": "[0004] BANJAR BANJAR ANYAR (004B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[003] PEREAN KANGIN",
+        "kdsls": "[0005] BANJAR BELUANGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[004] LUWUS",
+        "kdsls": "[0001] BANJAR PALIAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[004] LUWUS",
+        "kdsls": "[0002] BANJAR PUNJUAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[004] LUWUS",
+        "kdsls": "[0003] BANJAR BELAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[004] LUWUS",
+        "kdsls": "[0004] BANJAR LUWUS (004B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[004] LUWUS",
+        "kdsls": "[0005] BANJAR POYAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[004] LUWUS",
+        "kdsls": "[0006] BANJAR MANDUL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[005] MEKARSARI",
+        "kdsls": "[0001] BANJAR MOJAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[005] MEKARSARI",
+        "kdsls": "[0002] BANJAR PENENG (001P)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[005] MEKARSARI",
+        "kdsls": "[0003] BANJAR TUNDAK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[005] MEKARSARI",
+        "kdsls": "[0004] BANJAR TEMACUN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[005] MEKARSARI",
+        "kdsls": "[0005] BANJAR SEKAR GULA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[005] MEKARSARI",
+        "kdsls": "[0006] BANJAR KEROBOKAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[006] APUAN",
+        "kdsls": "[0001] BANJAR KAMBANGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[006] APUAN",
+        "kdsls": "[0002] BANJAR TINUNGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[006] APUAN",
+        "kdsls": "[0003] BANJAR JELANTIK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[006] APUAN",
+        "kdsls": "[0004] BANJAR APUAN (006B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[007] ANGSERI",
+        "kdsls": "[0001] BANJAR MUNDUK LUMBANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[007] ANGSERI",
+        "kdsls": "[0002] BANJAR ANGSERI KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[007] ANGSERI",
+        "kdsls": "[0003] BANJAR ANGSERI (009B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[007] ANGSERI",
+        "kdsls": "[0004] BANJAR TEGEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[007] ANGSERI",
+        "kdsls": "[2001] HUTAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[008] BANGLI",
+        "kdsls": "[0001] BANJAR SANDAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[008] BANGLI",
+        "kdsls": "[0002] BANJAR MUNDUK ANDONG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[008] BANGLI",
+        "kdsls": "[0003] BANJAR APIT YEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[008] BANGLI",
+        "kdsls": "[0004] BANJAR UMAPOH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[008] BANGLI",
+        "kdsls": "[0005] BANJAR GUNUNG KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[008] BANGLI",
+        "kdsls": "[0006] BANJAR BANGLI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[008] BANGLI",
+        "kdsls": "[0007] BANJAR TITIGALAR"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[008] BANGLI",
+        "kdsls": "[2001] HUTAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[009] BATURITI",
+        "kdsls": "[0001] BANJAR ABIANLUANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[009] BATURITI",
+        "kdsls": "[0002] BANJAR BANGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[009] BATURITI",
+        "kdsls": "[0003] BANJAR PACUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[009] BATURITI",
+        "kdsls": "[0004] BANJAR BATURITI KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[009] BATURITI",
+        "kdsls": "[0005] BANJAR BATURITI (009B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[009] BATURITI",
+        "kdsls": "[0006] BANJAR BATURITI KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[009] BATURITI",
+        "kdsls": "[0007] BANJAR PEKARANGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[009] BATURITI",
+        "kdsls": "[0008] BANJAR ABANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[010] BATUNYA",
+        "kdsls": "[0001] BANJAR BATUNYA (001B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[010] BATUNYA",
+        "kdsls": "[0002] BANJAR TAMAN TANDA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[010] BATUNYA",
+        "kdsls": "[0003] BANJAR JUWUK LEGI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[010] BATUNYA",
+        "kdsls": "[0004] BANJAR BANJAR ABING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[011] ANTAPAN",
+        "kdsls": "[0001] BANJAR ANTAPAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[011] ANTAPAN",
+        "kdsls": "[0002] BANJAR TALANGPATI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[011] ANTAPAN",
+        "kdsls": "[0003] BANJAR TOHJIWA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[011] ANTAPAN",
+        "kdsls": "[0004] BANJAR GELOGOR"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[011] ANTAPAN",
+        "kdsls": "[0005] BANJAR MAYUNGAN ANYAR"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[011] ANTAPAN",
+        "kdsls": "[0006] BANJAR MAYUNGAN LET"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[011] ANTAPAN",
+        "kdsls": "[2001] HUTAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[012] CANDIKUNING",
+        "kdsls": "[0001] BANJAR BATUSESA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[012] CANDIKUNING",
+        "kdsls": "[0002] BANJAR PEMUTERAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[012] CANDIKUNING",
+        "kdsls": "[0003] BANJAR BUKIT CATU (005B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[012] CANDIKUNING",
+        "kdsls": "[0004] BANJAR CANDI KUNING II (007B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[012] CANDIKUNING",
+        "kdsls": "[0005] BANJAR CANDI KUNING I"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[012] CANDIKUNING",
+        "kdsls": "[0006] BANJAR KEMBANG MERTA (018B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[012] CANDIKUNING",
+        "kdsls": "[2001] HUTAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[012] CANDIKUNING",
+        "kdsls": "[2003] HUTAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[060] BATURITI",
+        "kddesa": "[012] CANDIKUNING",
+        "kdsls": "[6002] DANAU BERATAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[001] REJASA",
+        "kdsls": "[0001] BANJAR REJASA KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[001] REJASA",
+        "kdsls": "[0002] BANJAR REJASA KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[001] REJASA",
+        "kdsls": "[0003] BANJAR KELEMBANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[001] REJASA",
+        "kdsls": "[0004] BANJAR PACUT"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[002] JEGU",
+        "kdsls": "[0001] BANJAR SIGARAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[002] JEGU",
+        "kdsls": "[0002] BANJAR CEPAG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[002] JEGU",
+        "kdsls": "[0003] BANJAR JEGU BALE AGUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[002] JEGU",
+        "kdsls": "[0004] BANJAR JEGU PANDE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[002] JEGU",
+        "kdsls": "[0005] BANJAR JEGU TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[002] JEGU",
+        "kdsls": "[0006] BANJAR JEGU TEGAL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[002] JEGU",
+        "kdsls": "[0007] BANJAR NGIS KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[002] JEGU",
+        "kdsls": "[0008] BANJAR NGIS KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[002] JEGU",
+        "kdsls": "[0009] BANJAR BENDUL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[003] RIANG GEDE",
+        "kdsls": "[0001] BANJAR DARMA KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[003] RIANG GEDE",
+        "kdsls": "[0002] BANJAR DARMA TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[003] RIANG GEDE",
+        "kdsls": "[0003] BANJAR DARMA KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[003] RIANG GEDE",
+        "kdsls": "[0004] BANJAR RIANG KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[003] RIANG GEDE",
+        "kdsls": "[0005] BANJAR RIANG TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[003] RIANG GEDE",
+        "kdsls": "[0006] BANJAR RIANG KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[003] RIANG GEDE",
+        "kdsls": "[0007] BANJAR RIANG DELOD SEMA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[003] RIANG GEDE",
+        "kdsls": "[0008] BANJAR RIANG DELOD SEMA GEDE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[003] RIANG GEDE",
+        "kdsls": "[0009] BANJAR RIANG ANCUT"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[004] BURUAN",
+        "kdsls": "[0001] BANJAR BURUAN KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[004] BURUAN",
+        "kdsls": "[0002] BANJAR BURUAN TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[004] BURUAN",
+        "kdsls": "[0003] BANJAR BURUAN KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[004] BURUAN",
+        "kdsls": "[0004] BANJAR BENANA KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[004] BURUAN",
+        "kdsls": "[0005] BANJAR BENANA KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[005] TAJEN",
+        "kdsls": "[0001] BANJAR TAJEN DAUH YEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[005] TAJEN",
+        "kdsls": "[0002] BANJAR TAJEN JEROAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[005] TAJEN",
+        "kdsls": "[0003] BANJAR TAJEN SEDAHAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[005] TAJEN",
+        "kdsls": "[0004] BANJAR TAJEN PANDE"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[005] TAJEN",
+        "kdsls": "[0005] BANJAR TAJEN KUTA BALI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[005] TAJEN",
+        "kdsls": "[0006] BANJAR CEPIK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[005] TAJEN",
+        "kdsls": "[0007] BANJAR CEPIK KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[006] PITRA",
+        "kdsls": "[0001] BANJAR SERASON"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[006] PITRA",
+        "kdsls": "[0002] BANJAR POHGENDING KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[006] PITRA",
+        "kdsls": "[0003] BANJAR POHGENDING KAWAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[006] PITRA",
+        "kdsls": "[0004] BANJAR NYULING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[006] PITRA",
+        "kdsls": "[0005] BANJAR NYELEKET"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[006] PITRA",
+        "kdsls": "[0006] BANJAR PITRA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[006] PITRA",
+        "kdsls": "[0007] BANJAR ASAH KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[006] PITRA",
+        "kdsls": "[0008] BANJAR ASAH KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[007] PENATAHAN",
+        "kdsls": "[0001] BANJAR MONGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[007] PENATAHAN",
+        "kdsls": "[0002] BANJAR BEDUGUL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[007] PENATAHAN",
+        "kdsls": "[0003] BANJAR PENATAHAN KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[007] PENATAHAN",
+        "kdsls": "[0004] BANJAR PENATAHAN KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[007] PENATAHAN",
+        "kdsls": "[0005] BANJAR KEKERAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[007] PENATAHAN",
+        "kdsls": "[0006] BANJAR TEGAYANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[008] TENGKUDAK",
+        "kdsls": "[0001] BANJAR PENGANGGAHAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[008] TENGKUDAK",
+        "kdsls": "[0002] BANJAR DENUMA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[008] TENGKUDAK",
+        "kdsls": "[0003] BANJAR TENGKUDAK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[008] TENGKUDAK",
+        "kdsls": "[0004] BANJAR PULUK-PULUK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[008] TENGKUDAK",
+        "kdsls": "[0005] BANJAR TINGKIH KEREP"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[009] MENGESTE",
+        "kdsls": "[0001] BANJAR PILING KAWAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[009] MENGESTE",
+        "kdsls": "[0002] BANJAR PILING TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[009] MENGESTE",
+        "kdsls": "[0003] BANJAR PILING KANGINAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[009] MENGESTE",
+        "kdsls": "[0004] BANJAR MENGESTA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[009] MENGESTE",
+        "kdsls": "[0005] BANJAR KEDAMPAL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[009] MENGESTE",
+        "kdsls": "[0006] BANJAR BELULANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[009] MENGESTE",
+        "kdsls": "[0007] BANJAR WONGAYA BETAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[010] PENEBEL",
+        "kdsls": "[0001] BANJAR PENEBEL KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[010] PENEBEL",
+        "kdsls": "[0002] BANJAR PENEBEL KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[010] PENEBEL",
+        "kdsls": "[0003] BANJAR KARADAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[010] PENEBEL",
+        "kdsls": "[0004] BANJAR DUKUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[010] PENEBEL",
+        "kdsls": "[0005] BANJAR KUPANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[010] PENEBEL",
+        "kdsls": "[0006] BANJAR UBUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[010] PENEBEL",
+        "kdsls": "[0007] BANJAR SUNANTAYA KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[010] PENEBEL",
+        "kdsls": "[0008] BANJAR SUNANTAYA KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[010] PENEBEL",
+        "kdsls": "[0009] BANJAR GUNUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[011] BIAUNG",
+        "kdsls": "[0001] BANJAR PUMAHAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[011] BIAUNG",
+        "kdsls": "[0002] BANJAR PEMANIS"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[011] BIAUNG",
+        "kdsls": "[0003] BANJAR PEMANIS KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[011] BIAUNG",
+        "kdsls": "[0004] BANJAR CACAB JANGKAHAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[011] BIAUNG",
+        "kdsls": "[0005] BANJAR BIAUNG KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[011] BIAUNG",
+        "kdsls": "[0006] BANJAR BIAUNG TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[011] BIAUNG",
+        "kdsls": "[0007] BANJAR BIAUNG KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[012] BABAHAN",
+        "kdsls": "[0001] BANJAR BABAHAN KAWAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[012] BABAHAN",
+        "kdsls": "[0002] BANJAR BABAHAN TENGAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[012] BABAHAN",
+        "kdsls": "[0003] BANJAR BABAHAN KANGINAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[012] BABAHAN",
+        "kdsls": "[0004] BANJAR DADIA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[012] BABAHAN",
+        "kdsls": "[0005] BANJAR BOLANGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[012] BABAHAN",
+        "kdsls": "[0006] BANJAR UTU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[013] SENGANAN",
+        "kdsls": "[0001] BANJAR SOKA KAWAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[013] SENGANAN",
+        "kdsls": "[0002] BANJAR SOKA KANGINAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[013] SENGANAN",
+        "kdsls": "[0003] BANJAR BUGBUGAN SARI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[013] SENGANAN",
+        "kdsls": "[0004] BANJAR BUGBUGAN KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[013] SENGANAN",
+        "kdsls": "[0005] BANJAR BUGBUGAN KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[013] SENGANAN",
+        "kdsls": "[0006] BANJAR BUGBUGAN ANYAR (016B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[013] SENGANAN",
+        "kdsls": "[0007] BANJAR SENGANAN KANGINAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[013] SENGANAN",
+        "kdsls": "[0008] BANJAR SENGANAN KAWAN KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[013] SENGANAN",
+        "kdsls": "[0009] BANJAR SENGANAN KAWAN KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[013] SENGANAN",
+        "kdsls": "[0010] BANJAR PAGI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[013] SENGANAN",
+        "kdsls": "[0011] BANJAR PACUNG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[013] SENGANAN",
+        "kdsls": "[0012] BANJAR KERIDAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[013] SENGANAN",
+        "kdsls": "[2001] HUTAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[014] JATILUWIH",
+        "kdsls": "[0001] BANJAR KESAMBI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[014] JATILUWIH",
+        "kdsls": "[0002] BANJAR KESAMBAHAN KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[014] JATILUWIH",
+        "kdsls": "[0003] BANJAR KESAMBAHAN KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[014] JATILUWIH",
+        "kdsls": "[0004] BANJAR JATILUWIH KAWAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[014] JATILUWIH",
+        "kdsls": "[0005] BANJAR JATILUWIH KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[014] JATILUWIH",
+        "kdsls": "[0006] BANJAR GUNUNGSARI DESA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[014] JATILUWIH",
+        "kdsls": "[0007] BANJAR GUNUNGSARI UMAKAYU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[014] JATILUWIH",
+        "kdsls": "[0008] BANJAR GUNUNGSARI KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[014] JATILUWIH",
+        "kdsls": "[2001] HUTAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[015] WONGAYA GEDE",
+        "kdsls": "[0001] BANJAR WONGAYA KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[015] WONGAYA GEDE",
+        "kdsls": "[0002] BANJAR WONGAYA KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[015] WONGAYA GEDE",
+        "kdsls": "[0003] BANJAR WONGAYA KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[015] WONGAYA GEDE",
+        "kdsls": "[0004] BANJAR WONGAYA BENDUL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[015] WONGAYA GEDE",
+        "kdsls": "[0005] BANJAR KELONCING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[015] WONGAYA GEDE",
+        "kdsls": "[0006] BANJAR BATU KAMBING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[015] WONGAYA GEDE",
+        "kdsls": "[0007] BANJAR BENGKEL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[015] WONGAYA GEDE",
+        "kdsls": "[0008] BANJAR AMPLAS"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[015] WONGAYA GEDE",
+        "kdsls": "[0009] BANJAR SANDAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[016] PESAGI",
+        "kdsls": "[0001] BANJAR PEGUBUNGAN KAUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[016] PESAGI",
+        "kdsls": "[0002] BANJAR TEGAL SEKA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[016] PESAGI",
+        "kdsls": "[0003] BANJAR PEGUBUNGAN KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[016] PESAGI",
+        "kdsls": "[0004] BANJAR CANGKUP"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[016] PESAGI",
+        "kdsls": "[0005] BANJAR KUUM KELADI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[016] PESAGI",
+        "kdsls": "[0006] BANJAR MUNDUK JUWET"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[016] PESAGI",
+        "kdsls": "[0007] BANJAR PESAGI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[016] PESAGI",
+        "kdsls": "[0008] BANJAR TEMUKUAYA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[017] TEGALINGGAH",
+        "kdsls": "[0001] BANJAR TEGALLINGGAH KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[017] TEGALINGGAH",
+        "kdsls": "[0002] BANJAR TEGALLINGGAH KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[017] TEGALINGGAH",
+        "kdsls": "[0003] BANJAR TEGALLINGGAH PONDOK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[017] TEGALINGGAH",
+        "kdsls": "[0004] BANJAR TATAG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[018] SANGKETAN",
+        "kdsls": "[0001] BANJAR SANGKETAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[018] SANGKETAN",
+        "kdsls": "[0002] BANJAR PURING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[018] SANGKETAN",
+        "kdsls": "[0003] BANJAR ANYAR"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[018] SANGKETAN",
+        "kdsls": "[0004] BANJAR MUNDUK DAWA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[018] SANGKETAN",
+        "kdsls": "[0005] BANJAR PEKANDELAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[018] SANGKETAN",
+        "kdsls": "[0006] BANJAR BUN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[070] PENEBEL",
+        "kddesa": "[018] SANGKETAN",
+        "kdsls": "[0007] BANJAR BONGLI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[001] BELATUNGAN",
+        "kdsls": "[0001] BANJAR ANTAP GAWANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[001] BELATUNGAN",
+        "kdsls": "[0002] BANJAR YEH SIBUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[001] BELATUNGAN",
+        "kdsls": "[0003] BANJAR MUNDUK GAWANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[001] BELATUNGAN",
+        "kdsls": "[0004] BANJAR DELOD CEKING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[001] BELATUNGAN",
+        "kdsls": "[0005] BANJAR DAJAN CEKING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[001] BELATUNGAN",
+        "kdsls": "[0006] BANJAR MUNDUK NGANDANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[002] KEBON PADANGAN",
+        "kdsls": "[0001] BANJAR GALIUKIR KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[002] KEBON PADANGAN",
+        "kdsls": "[0002] BANJAR GALIUKIR KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[002] KEBON PADANGAN",
+        "kdsls": "[0003] BANJAR KEBON KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[002] KEBON PADANGAN",
+        "kdsls": "[0004] BANJAR KEBON KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[002] KEBON PADANGAN",
+        "kdsls": "[0005] BANJAR BALE TIMBANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[003] BELIMBING",
+        "kdsls": "[0001] BANJAR SURADADI (001B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[003] BELIMBING",
+        "kdsls": "[0002] BANJAR DUREN TALUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[003] BELIMBING",
+        "kdsls": "[0003] BANJAR BELANTIBAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[003] BELIMBING",
+        "kdsls": "[0004] BANJAR BELIMBING DESA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[003] BELIMBING",
+        "kdsls": "[0005] BANJAR BENITI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[003] BELIMBING",
+        "kdsls": "[0006] BANJAR BELIMBING ANYAR"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[003] BELIMBING",
+        "kdsls": "[0007] BANJAR BELIMBING TEGAL"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[003] BELIMBING",
+        "kdsls": "[0008] BANJAR PEMUDUNGAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[004] SANDA",
+        "kdsls": "[0001] BANJAR SEKAR SANDAT"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[004] SANDA",
+        "kdsls": "[0002] BANJAR SANDA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[004] SANDA",
+        "kdsls": "[0003] BANJAR PAKA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[005] BATUNGSEL",
+        "kdsls": "[0001] BANJAR BATUNGSEL KAJA (003P)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[005] BATUNGSEL",
+        "kdsls": "[0002] BANJAR BATUNGSEL KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[005] BATUNGSEL",
+        "kdsls": "[0003] BANJAR PEMPATAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[006] PUJUNGAN",
+        "kdsls": "[0001] BANJAR MEKARSARI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[006] PUJUNGAN",
+        "kdsls": "[0002] BANJAR MARGASARI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[006] PUJUNGAN",
+        "kdsls": "[0003] BANJAR TAMANSARI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[006] PUJUNGAN",
+        "kdsls": "[0004] BANJAR MERTASARI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[006] PUJUNGAN",
+        "kdsls": "[0005] BANJAR PUSPASARI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[006] PUJUNGAN",
+        "kdsls": "[0006] BANJAR TIBUDALEM (016B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[007] PAJAHAN",
+        "kdsls": "[0001] BANJAR BANYUSARI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[007] PAJAHAN",
+        "kdsls": "[0002] BANJAR PAJAHAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[007] PAJAHAN",
+        "kdsls": "[0003] BANJAR TANGIS"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[007] PAJAHAN",
+        "kdsls": "[0004] BANJAR DUREN MINCID"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[007] PAJAHAN",
+        "kdsls": "[0005] BANJAR TANAH SARI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[007] PAJAHAN",
+        "kdsls": "[0006] BANJAR KELAU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[008] MUNDUK TEMU",
+        "kdsls": "[0001] BANJAR KEBONJERO KAUH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[008] MUNDUK TEMU",
+        "kdsls": "[0002] BANJAR KEBONJERO KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[008] MUNDUK TEMU",
+        "kdsls": "[0003] BANJAR ANGGASARI KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[008] MUNDUK TEMU",
+        "kdsls": "[0004] BANJAR ANGGASARI KAJA (006B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[008] MUNDUK TEMU",
+        "kdsls": "[0005] BANJAR MUNDUKTEMU KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[008] MUNDUK TEMU",
+        "kdsls": "[0006] BANJAR MUNDUKTEMU KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[009] PUPUAN",
+        "kdsls": "[0001] BANJAR KAYU PADI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[009] PUPUAN",
+        "kdsls": "[0002] BANJAR KAYU PURING"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[009] PUPUAN",
+        "kdsls": "[0003] BANJAR KUBU"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[009] PUPUAN",
+        "kdsls": "[0004] BANJAR PUPUAN (009B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[009] PUPUAN",
+        "kdsls": "[0005] BANJAR SEMOJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[010] BANTIRAN",
+        "kdsls": "[0001] BANJAR BANTIRAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[010] BANTIRAN",
+        "kdsls": "[0002] BANJAR BANTIRAN KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[010] BANTIRAN",
+        "kdsls": "[0003] BANJAR AMBANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[010] BANTIRAN",
+        "kdsls": "[0004] BANJAR TEMU SARI"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[010] BANTIRAN",
+        "kdsls": "[0005] BANJAR ASAH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[010] BANTIRAN",
+        "kdsls": "[0006] BANJAR PALISAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[010] BANTIRAN",
+        "kdsls": "[0007] BANJAR SASAAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[010] BANTIRAN",
+        "kdsls": "[0008] BANJAR TEJA BUKIT"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[010] BANTIRAN",
+        "kdsls": "[0009] BANJAR SELEKSEK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[011] PADANGAN",
+        "kdsls": "[0001] BANJAR PADANGAN KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[011] PADANGAN",
+        "kdsls": "[0002] BANJAR PADANGAN KAWAN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[011] PADANGAN",
+        "kdsls": "[0003] BANJAR PADANGAN KANGIN"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[011] PADANGAN",
+        "kdsls": "[0004] BANJAR PADANGAN KAJA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[011] PADANGAN",
+        "kdsls": "[0005] BANJAR DAUH TUKAD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[012] JELIJIH PUNGGANG",
+        "kdsls": "[0001] BANJAR JELIJIH KELOD"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[012] JELIJIH PUNGGANG",
+        "kdsls": "[0002] BANJAR JELIJIH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[012] JELIJIH PUNGGANG",
+        "kdsls": "[0003] BANJAR PUNGGANG"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[013] KARYA SARI",
+        "kdsls": "[0001] BANJAR KARYASARI (001B)"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[013] KARYA SARI",
+        "kdsls": "[0002] BANJAR ASAH TEGEH"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[014] SAI",
+        "kdsls": "[0001] BANJAR YEH TUA"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[014] SAI",
+        "kdsls": "[0002] BANJAR GAMBUK"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[014] SAI",
+        "kdsls": "[0003] BANJAR YEH BUSBUS"
+    },
+    {
+        "kdprov": "[51] BALI",
+        "kdkab": "[02] TABANAN",
+        "kdkec": "[080] PUPUAN",
+        "kddesa": "[014] SAI",
+        "kdsls": "[0004] BANJAR SAI"
+    }
+]
